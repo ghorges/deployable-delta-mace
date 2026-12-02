@@ -1,0 +1,27 @@
+model: CC_TL_128L1
+dataset: data/processed/molecular_graph/xyz/cc_{split}.xyz
+prepared_dataset: data/mace_h5/molecular_graph/cc/cc_{split}
+seed: 123
+foundation_checkpoint: checkpoints/dft_base_128L1_swa20.model
+model_parameters:
+  model: MACE
+  hidden_irreps: 128x0e + 128x1o
+  num_interactions: 2
+  correlation: 3
+  r_max: 5.0
+  default_dtype: float64
+training:
+  batch_size: 64
+  max_num_epochs: 20
+  patience: 20
+  energy_weight: 10000.0
+  forces_weight: 0.0
+  scaling: no_scaling
+  lr: 0.001
+  num_workers: 8
+  ema: true
+  ema_decay: 0.99
+  amsgrad: true
+references: manifests/references_cc.json
+statistics_file: data/mace_h5/molecular_graph/cc/cc_statistics.json
+energy_key: REF_energy

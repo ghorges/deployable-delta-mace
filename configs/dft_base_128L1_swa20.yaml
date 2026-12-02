@@ -1,0 +1,30 @@
+model: DFT_Base_128L1_SWA20
+dataset: data/processed/molecular_graph/xyz/dft_{split}.xyz
+prepared_dataset: data/mace_h5/molecular_graph/dft/dft_{split}
+seed: 123
+model_parameters:
+  model: MACE
+  hidden_irreps: 128x0e + 128x1o
+  num_interactions: 2
+  correlation: 3
+  r_max: 5.0
+  default_dtype: float64
+training:
+  batch_size: 32
+  max_num_epochs: 20
+  patience: 20
+  energy_weight: 1.0
+  forces_weight: 1000.0
+  lr: 0.01
+  num_workers: 8
+  swa: true
+  start_swa: 10
+  ema: true
+  ema_decay: 0.99
+  amsgrad: true
+  swa_energy_weight: 1000.0
+  swa_forces_weight: 100.0
+references: manifests/references_dft.json
+statistics_file: data/mace_h5/molecular_graph/dft/dft_statistics.json
+energy_key: REF_energy
+forces_key: REF_forces

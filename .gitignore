@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments & packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Large raw / intermediate datasets (downloaded separately)
+data/raw/
+data/processed/
+data/mace_h5/
+runs/
+*.h5
+*.hdf5
+*.tmp.xyz
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
