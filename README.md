@@ -1,6 +1,6 @@
-# Deployable Explicit Dual-Surrogate Delta-Learning Force Fields
+# Modular Dual-Surrogate Delta-Learning Potentials
 
-Source code, trained double-precision MACE checkpoints, zero-leakage molecular-graph split manifests, and analytical `CCSD(T)/cc-pVTZ` nuclear force benchmark accompanying the manuscript *"Deployable Explicit Dual-Surrogate $\Delta$-Learning Force Fields: Variance Mechanics, Asymmetric Compression, and Immunity to Coupled-Cluster Force Forgetting"*.
+Source code, trained double-precision MACE checkpoints, zero-leakage molecular-graph split manifests, and analytical `CCSD(T)/cc-pVTZ` nuclear force benchmark accompanying the manuscript *"Coupled-Cluster Accuracy Without Force Forgetting via Modular Dual-Surrogate $\Delta$-Learning Potentials"*.
 
 ## 1. System Requirements
 
